@@ -54,7 +54,7 @@ const Hero = () => {
             </Button>
             
             <button 
-              className="border-primary-foreground/20 text-primary-foreground hover:bg-primary-foreground/10 px-8 py-2 bg-white rounded-lg text-black text-lg"
+              className="px-5 py-2 bg-white text-gray-900 rounded-lg hover:opacity-40 ease-out transition-all "
             >
               Kitoblarni ko'rish
             </button>
